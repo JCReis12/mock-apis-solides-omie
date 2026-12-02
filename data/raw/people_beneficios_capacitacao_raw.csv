@@ -1,0 +1,11 @@
+colaborador_id,nome,sulamerica_status,sulamerica_plano,sulamerica_dependentes,sulamerica_custo_mensal,wellhub_status,wellhub_plano,wellhub_checkins_mes,wellhub_custo_mensal,porto_seguro_status,porto_seguro_cobertura,flash_status,flash_saldo_atual,vixting_aso_status,vixting_proximo_aso,vixting_atestados_periodo,alura_licenca,senai_cursos
+101,Ana Beatriz Souza,Ativo,Especial 100,1,650.00,Ativo,Gold,12,150.00,Ativo,Morte/Invalidez 24x salário,Ativo,450.00,Válido,2027-03-10,0,Ativa,Inscrito - Gestão Ágil
+102, carlos eduardo lima ,ativo,Clássico,0,520.00,Inativo,Nenhum,0,0.00,Ativo,Morte/Invalidez 24x salário,Ativo,120.00,Válido,2027-01-15,0,Inativa,Nenhum
+103,Mariana Ribeiro Costa,Ativo,Executivo,2,750.00,Ativo,Platinum,18,200.00,Ativo,Morte/Invalidez 36x salário,Ativo,620.00,Válido,2026-12-01,0,Ativa,Concluído - Cloud Architecture
+104,Rodrigo Silva Santos,Ativo,Especial 100,1,650.00,Ativo,Silver,8,100.00,Ativo,Morte/Invalidez 24x salário,Ativo,310.00,Válido,2027-05-10,0,Ativa,Inscrito - Negociação Estratégica
+105,Fernanda Oliveira Mendes,Ativo,Especial 100,0,650.00,Ativo,Gold,15,150.00,Ativo,Morte/Invalidez 24x salário,Ativo,510.00,Válido,2027-08-19,1,Ativa,Concluído - Engenharia de Dados
+106,Lucas Gabriel Ferreira,Ativo,Clássico,-2,520.00,Ativo,Silver,150,100.00,Ativo,Morte/Invalidez 24x salário,Ativo,-50.00,Pendente,2026-11-30,2,Ativa,Nenhum
+107,Juliana Rocha Martins,Ativo,Executivo,2,750.00,Ativo,Gold,10,150.00,Ativo,Morte/Invalidez 36x salário,Ativo,390.00,Válido,2027-04-07,0,Ativa,Concluído - Liderança People
+108,Rafael Augusto Pereira,Inativo,Nenhum,0,0.00,Inativo,Nenhum,0,0.00,Inativo,Sem cobertura (PJ),Inativo,0.00,Não aplicável,,0,Ativa,Nenhum
+109,Camila Nogueira Alves,Ativo,Clássico,1,520.00,Ativo,Silver,,100.00,Ativo,Morte/Invalidez 24x salário,Ativo,275.00,Válido,2027-01-22,0,Inativa,Inscrito - Controladoria Digital
+110,Bruno Henrique Castro,Ativo,Clássico,0,520.00,Ativo,Silver,6,100.00,Ativo,Morte/Invalidez 24x salário,Ativo,190.00,Válido,2027-06-01,0,Ativa,Nenhum

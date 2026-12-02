@@ -1,0 +1,20 @@
+colaborador_cpf,periodo,id_lancamento,data_lancamento,categoria,origem_integracao,descricao,valor,status_pagamento,ruido_estocastico
+123.456.789-00,2026-10,OMIE-202610-001,2026-10-08,Viagens Corporativas,Onfly - Refund,Passagem aérea e deslocamento para reunião presencial em São Paulo,940.50,Pago,0.112
+123.456.789-00,2026-10,OMIE-202610-002,2026-10-15,Reembolso de Despesas,Flash - Gestão de Despesas,Alimentação e táxi durante evento técnico,285.00,Pago,0.521
+123.456.789-00,2026-10,OMIE-202610-003,2026-10-22,Hospedagem,Onfly - Refund,Diária de hotel em São Paulo (1 noite),420.00,Pago,0.884
+12345678900,2026-09,OMIE-202609-001,2026-09-12, reembolso de despesas ,Flash - Gestão de Despesas,Compra de periférico autorizado (headset corporativo),310.00,pago,0.342
+456.789.012-34,2026-10,OMIE-202610-010,2026-10-05,Infraestrutura Cloud,Direto Omie,Créditos extraordinários para cluster de homologação Gemini / GCP,1850.00,Pago,0.674
+456.789.012-34,2026-10,OMIE-202610-011,2026-10-18,Reembolso de Despesas,Flash - Gestão de Despesas,Certificação Professional Cloud Architect Google Cloud,1200.00,Pago,0.903
+321.654.987-88,2026-10,OMIE-202610-020,2026-10-04,Viagens Corporativas,Onfly - Refund,Passagens aéreas ida e volta para visita a cliente enterprise em Belo Horizonte,1420.00,Pago,0.449
+321.654.987-88,2026-10,OMIE-202610-021,2026-10-06,Hospedagem,Onfly - Refund,2 diárias de hotel em Belo Horizonte,850.00,Pago,0.771
+321.654.987-88,2026-10,OMIE-202610-022,2026-10-12,Reembolso de Despesas,Flash - Gestão de Despesas,Jantar de relacionamento com tomadores de decisão do cliente,540.00,Pago,0.238
+32165498788,2026-09,OMIE-202609-020,2026-09-18,Viagens Corporativas,Onfly - Refund,Deslocamento e transporte terrestre para feira de tecnologia,320.00,Pago,0.665
+111.222.333-44,2026-10,OMIE-202610-030,2026-10-09,Reembolso de Despesas,Flash - Gestão de Despesas,Livros técnicos e assinatura de ferramentas de dados,195.00,Pago,0.129
+111.222.333-44,2026-10,OMIE-202610-031,2026-10-14,Viagens Corporativas,Onfly - Refund,Erro de integração valor aberrante teste,850000.00,Pago,0.998
+55566677788,2026-10,OMIE-202610-032,2026-10-19,Reembolso de Despesas,Flash - Gestão de Despesas,Estorno lançado incorretamente como valor negativo,-240.00,Pendente,0.541
+222.333.444-55,2026-10,OMIE-202610-033,2026-10-11,Treinamento e Eventos,Direto Omie,Ingresso congresso CONARH 2026,1150.00,Pago,0.402
+666.777.888-99,2026-10,OMIE-202610-034,2026-10-20,Infraestrutura Cloud,Direto Omie,Licença IDE e ambiente sandbox backend,,Pago,0.715
+888.999.000-11,2026-10,OMIE-202610-035,2026-10-16,Viagens Corporativas,Onfly - Refund,Passagem rodoviária e táxi visita comercial Campinas,390.00,Pago,0.289
+888.999.000-11,2026-10,OMIE-202610-036,2026-10-25,  reembolso de despesas  ,Flash - Gestão de Despesas,Almoço comercial com prospect,165.00,Aprovado,0.610
+123.456.789-00,2026-10,OMIE-202610-001,2026-10-08,Viagens Corporativas,Onfly - Refund,Passagem aérea e deslocamento para reunião presencial em São Paulo,940.50,Pago,0.112
+12345,2026-10,OMIE-202610-999,2026-10-28,Desconhecida,Direto Omie,Lançamento com CPF inválido,100.00,Pago,0.001
