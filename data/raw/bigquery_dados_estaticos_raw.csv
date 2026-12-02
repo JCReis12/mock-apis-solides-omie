@@ -1,0 +1,13 @@
+colaborador_id,nome,colaborador_cpf,email_corporativo,cargo,departamento,centro_custo,regime_contratacao,status,data_admissao,gestor_direto,hash_sincronizacao_interna,ruido_log_sistema
+101,Ana Beatriz Souza,123.456.789-00,ana.souza@inovanet.tech,Analista de Dados Sênior,Tecnologia e Dados,CC-101-TECH,CLT,Ativo,2024-03-10,Mariana Ribeiro Costa,a1b2c3d4,0.8421
+102,  carlos eduardo lima  ,98765432111,CARLOS.LIMA@INOVANET.TECH,analista financeiro pleno, financeiro ,cc-201-fin, clt ,ativo,2025-01-15,Diretoria Financeira,e5f6g7h8,0.1932
+103,Mariana Ribeiro Costa,456.789.012-34,mariana.costa@inovanet.tech,Tech Lead de Infraestrutura & Cloud,Infraestrutura e TI,CC-102-INFRA,CLT,Ativo,2023-08-01,CTO Inovanet,i9j0k1l2,0.5540
+104,Rodrigo Silva Santos,321.654.987-88,rodrigo.santos@inovanet.tech,Executivo de Contas Sênior,Comercial e Clientes,CC-301-COM,clt,Ativo,2024-05-10,Diretoria Comercial,m3n4o5p6,0.7711
+105,Fernanda Oliveira Mendes,111.222.333-44,fernanda.mendes@inovanet.tech,Engenheira de Dados Plena,Tecnologia e Dados,CC-101-TECH,CLT,Ativo,2024-08-19,Mariana Ribeiro Costa,q7r8s9t0,0.2094
+106,Lucas Gabriel Ferreira,55566677788,lucas.ferreira@inovanet.tech,  Analista de Suporte N2 ,Infraestrutura e TI,CC-102-INFRA,CLT,ATIVO,2025-02-03,Mariana Ribeiro Costa,u1v2w3x4,0.9102
+107,Juliana Rocha Martins,222.333.444-55,juliana.martins@inovanet.tech,Coordenadora de RH,People e RH,CC-401-RH,CLT,Ativo,2022-11-07,Diretoria Executiva,y5z6a7b8,0.3418
+108,Rafael Augusto Pereira,666.777.888-99,rafael.pereira@inovanet.tech,Desenvolvedor Backend Sênior,Tecnologia e Dados,CC-101-TECH,PJ,Ativo,2023-04-12,Mariana Ribeiro Costa,c9d0e1f2,0.6185
+109,Camila Nogueira Alves,777.888.999-00,,Analista de Controladoria,Financeiro,CC-201-FIN,CLT,Férias,2024-01-22,,g3h4i5j6,0.0449
+110,Bruno Henrique Castro,88899900011,bruno.castro@inovanet.tech,Consultor Comercial Pleno,comercial e clientes,CC-301-COM,CLT,Ativo,2025-06-01,Diretoria Comercial,k7l8m9n0,0.4873
+101,Ana Beatriz Souza,123.456.789-00,ana.souza@inovanet.tech,Analista de Dados Sênior,Tecnologia e Dados,CC-101-TECH,CLT,Ativo,2024-03-10,Mariana Ribeiro Costa,a1b2c3d4,0.8421
+999,Registro Corrompido Teste,12345,erro@inovanet.tech,Desconhecido,Teste,CC-999,CLT,Inativo,data-invalida,,zzzz9999,0.9999

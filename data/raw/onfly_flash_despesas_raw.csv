@@ -1,0 +1,16 @@
+id_registro,plataforma,colaborador_cpf,periodo,data_despesa,categoria,descricao,valor,status_aprovacao
+ONFLY-2610-01,Onfly,123.456.789-00,2026-10,2026-10-08,Viagens Corporativas,Passagem aérea e deslocamento para reunião presencial em São Paulo,940.50,Aprovado e Pago
+FLASH-2610-02,Flash,123.456.789-00,2026-10,2026-10-15,Reembolso de Despesas,Alimentação e táxi durante evento técnico,285.00,Aprovado e Pago
+ONFLY-2610-03,Onfly,123.456.789-00,2026-10,2026-10-22,Hospedagem,Diária de hotel em São Paulo (1 noite),420.00,Aprovado e Pago
+FLASH-2609-01, flash ,12345678900,2026-09,2026-09-12,Reembolso de Despesas,Compra de periférico autorizado (headset corporativo),310.00,Aprovado e Pago
+FLASH-2610-11,Flash,456.789.012-34,2026-10,2026-10-18,Reembolso de Despesas,Certificação Professional Cloud Architect Google Cloud,1200.00,Aprovado e Pago
+ONFLY-2610-20,Onfly,321.654.987-88,2026-10,2026-10-04,Viagens Corporativas,Passagens aéreas ida e volta para visita a cliente enterprise em Belo Horizonte,1420.00,Aprovado e Pago
+ONFLY-2610-21,Onfly,321.654.987-88,2026-10,2026-10-06,Hospedagem,2 diárias de hotel em Belo Horizonte,850.00,Aprovado e Pago
+FLASH-2610-22,Flash,321.654.987-88,2026-10,2026-10-12,Reembolso de Despesas,Jantar de relacionamento com tomadores de decisão do cliente,540.00,Aprovado e Pago
+ONFLY-2609-20,onfly,32165498788,2026-09,2026-09-18,Viagens Corporativas,Deslocamento e transporte terrestre para feira de tecnologia,320.00,Aprovado e Pago
+FLASH-2610-30,Flash,111.222.333-44,2026-10,2026-10-09,Reembolso de Despesas,Livros técnicos e assinatura de ferramentas de dados,195.00,Aprovado e Pago
+ONFLY-2610-31,Onfly,111.222.333-44,2026-10,2026-10-14,Viagens Corporativas,Erro de integração valor aberrante teste,850000.00,Aprovado e Pago
+FLASH-2610-32,Flash,55566677788,2026-10,2026-10-19,Reembolso de Despesas,Estorno lançado incorretamente como valor negativo,-240.00,Pendente
+ONFLY-2610-35,Onfly,888.999.000-11,2026-10,2026-10-16,Viagens Corporativas,Passagem rodoviária e táxi visita comercial Campinas,390.00,Aprovado e Pago
+FLASH-2610-36,Flash,88899900011,2026-10,2026-10-25,Reembolso de Despesas,Almoço comercial com prospect,165.00,Aprovado
+ONFLY-2610-01,Onfly,123.456.789-00,2026-10,2026-10-08,Viagens Corporativas,Passagem aérea e deslocamento para reunião presencial em São Paulo,940.50,Aprovado e Pago

@@ -26,6 +26,10 @@ dist/
 # JetBrains IDE
 .idea/
 
+# VS Code / Antigravity local settings & Python venv
+.vscode/
+.venv/
+
 # Unit test reports
 TEST*.xml
 

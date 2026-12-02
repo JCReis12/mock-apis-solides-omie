@@ -1,0 +1,12 @@
+colaborador_id,nome,colaborador_cpf,cargo,departamento,status,data_admissao,salario_base,vale_refeicao_alimentacao,plano_saude_sulamerica,wellhub_gympass,auxilio_home_office,total_beneficios_fixos,custo_fixo_total,versao_schema_interno
+101,Ana Beatriz Souza,123.456.789-00,Analista de Dados Sênior,Tecnologia e Dados,Ativo,2024-03-10,8500.00,880.00,650.00,150.00,200.00,1880.00,10380.00,v1_raw
+102, carlos eduardo lima ,98765432111,Analista Financeiro Pleno, financeiro ,ativo,2025-01-15,6200.00,880.00,520.00,0.00,200.00,1600.00,7800.00,v1_raw
+103,Mariana Ribeiro Costa,456.789.012-34,Tech Lead de Infraestrutura & Cloud,Infraestrutura e TI,Ativo,2023-08-01,12500.00,880.00,750.00,200.00,250.00,2080.00,14580.00,v1_raw
+104,Rodrigo Silva Santos,321.654.987-88,Executivo de Contas Sênior,Comercial e Clientes,Ativo,2024-05-10,9000.00,880.00,650.00,100.00,150.00,1780.00,10780.00,v1_raw
+105,Fernanda Oliveira Mendes,111.222.333-44,Engenheira de Dados Plena,Tecnologia e Dados,Ativo,2024-08-19,999999.00,880.00,650.00,150.00,200.00,1880.00,1001879.00,v1_raw
+106,Lucas Gabriel Ferreira,55566677788,Analista de Suporte N2,Infraestrutura e TI,ATIVO,2025-02-03,-4800.00,880.00,,100.00,200.00,1180.00,-3620.00,v1_raw
+107,Juliana Rocha Martins,222.333.444-55,Coordenadora de RH,People e RH,Ativo,2022-11-07,10800.00,880.00,750.00,150.00,200.00,1980.00,12780.00,v1_raw
+108,Rafael Augusto Pereira,666.777.888-99,Desenvolvedor Backend Sênior,Tecnologia e Dados,Ativo,2023-04-12,,0.00,0.00,0.00,0.00,0.00,,v1_raw
+109,Camila Nogueira Alves,777.888.999-00,Analista de Controladoria,Financeiro,Férias,2024-01-22,7100.00,880.00,520.00,100.00,,1500.00,8600.00,v1_raw
+110,Bruno Henrique Castro,88899900011,Consultor Comercial Pleno,comercial e clientes,Ativo,2025-06-01,6800.00,880.00,520.00,100.00,150.00,1650.00,8450.00,v1_raw
+103,Mariana Ribeiro Costa,456.789.012-34,Tech Lead de Infraestrutura & Cloud,Infraestrutura e TI,Ativo,2023-08-01,12500.00,880.00,750.00,200.00,250.00,2080.00,14580.00,v1_raw
